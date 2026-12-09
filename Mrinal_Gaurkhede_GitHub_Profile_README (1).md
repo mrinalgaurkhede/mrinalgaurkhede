@@ -119,9 +119,9 @@ Add the issuing organization, credential URL, and completion date to each item w
 
 I am interested in opportunities and collaborations in **Machine Learning, Data Science, Data Analytics, and Python development**.
 
-- LinkedIn: ADD_YOUR_LINKEDIN_URL
-- Email: ADD_YOUR_EMAIL
-- Portfolio: ADD_YOUR_LIVE_PORTFOLIO_URL
+- LinkedIn: https://www.linkedin.com/in/mrinal-gaurkhede-6a488a285/
+- Email: mrinaldeepakgaurkhede@gmail.com
+
 
 <div align="center">
 
